@@ -1,0 +1,11 @@
+1.CREATE TABLE IF NOT EXISTS `gd_calf_wt` (
+  `wt_id` int(11) NOT NULL AUTO_INCREMENT,
+  `calf_id` int(11) NOT NULL,
+  `dow` date NOT NULL,
+  `weight` int(11) NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY (`wt_id`)
+);
+
+2.ALTER TABLE `gd_constants` ADD  `feeding_days` DOUBLE NOT NULL AFTER  `tentative_days`
+

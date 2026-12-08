@@ -1,0 +1,71 @@
+
+#############
+EDITED FILES from 17-5-2013
+#############
+
+
+
+1.Daily Production
+  ----------------
+	cow number - sort order
+
+2.Cow number
+  ----------
+	Add manually for calf
+
+3.Daily production summary
+  -------------------------
+	previous dates production
+
+4. backup all
+  ------------
+
+5.Report
+  ------
+	Cow details to show 
+
+6.Report
+  ---------
+	customer sale report
+	(bottom image)
+	(individual sale report and mnthly sale report)
+
+
+
+
+
+SHOW and Edit farm address,
+SHOW and Edit PDF footer, and
+SHow and edit constants
+
+in " Manage Farm "
+
+
+
+
+
+
+DATABASE CHANGES
+================
+1.ALTER TABLE `gd_cowreg` CHANGE `cow_num` `cow_num` VARCHAR( 50 ) NULL DEFAULT NULL;
+
+2.CREATE TABLE IF NOT EXISTS `gd_pdffooter` (
+  `pdf_id` int(11) NOT NULL auto_increment,
+  `pdf_image` varchar(100) NOT NULL,
+  `status` tinyint(4) NOT NULL,
+  PRIMARY KEY  (`pdf_id`)
+);
+
+3.CREATE TABLE IF NOT EXISTS `gd_farmadress` (
+  `adr_id` int(11) NOT NULL auto_increment,
+  `farmname` varchar(100) NOT NULL,
+  `adr1` varchar(150) NOT NULL,
+  `adr2` varchar(150) NOT NULL,
+  `status` tinyint(4) NOT NULL,
+  PRIMARY KEY  (`adr_id`)
+);
+
+4.
+
+INSERT INTO `gd_farmadress` (`adr_id`, `farmname`, `adr1`, `adr2`, `status`) VALUES
+(1, 'GRAND DIARY FARM', 'KIZHAKKEPPURAM', 'Ph : 9496740713', 1);

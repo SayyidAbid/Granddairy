@@ -1,0 +1,132 @@
+Edited files
+================
+
+1.milkproduction.php 
+2.reports.php
+3.FarmStatistics.php
+4.gd_process.php
+5.CattleRegistration.php
+6.managecow.php
+7.CalfWeight.php
+8. Injection.php
+9.showcalfdetails.php
+10.forwaitchart.php
+11.CurrentCalfDetails.php
+12.MeturedCalfDetails.php
+13.SoldCalfDetails.php
+14.EditCalfDetails.php
+15.CurrentCalfDetails_htmltopdf.php
+16.show_calfWeightChart.php
+17.PDF_CalfWeightChart.php
+18.Print_CalfWeightChart.php
+19.Calfwtchart_htmltopdf.php
+20.forshow_milkyield.php
+21.show_milkyield.php
+22.ShowCowDetails.php
+23.PDF_Milkyield.php
+24.Print_Milkyield.php
+25.Milkyield_htmltopdf.php
+26.FeedingCalfDetails.php
+27.PDF_FeedingCalfDetails.php
+28.PrintFeedingCalfDetails.php
+29.FeedingCalfDetails_htmltopdf.php
+30.showNonProductiveCows.php
+31.Constants.php
+32.PDF_Nonproductivecows.php
+33.PrintNonprodutivecows.php
+34.Nonproductive_htmltopdf.php
+35.PDF_Farmstatistics.php
+36.printFarmstatistics.php
+37.Farmstatistics_htmltopdf.php
+
+
+
+frm_process
+============
+1.insert_milkproduction.php
+2.insert_cattle.php
+3.insert_calf_wt.php
+4.update_calf.php
+5.update_constants.php
+
+
+images/
+==============
+1.statistics.png
+2.statistics_over.png
+3.calfswt_over.png
+4.calfswt.png
+5.wt_chart.png
+6.wt_chart_over.png
+7.feeding.png
+8.feeding_over.png
+9.non_cows_over.png
+10.non_cows.png
+11.milk_yield_over.png
+12.milk_yield.png
+13.wt.png
+
+css
+=========
+1.style.css
+
+
+ajax
+======
+1.tips.php
+2.CheckCownum.php
+3.tipscalf.php
+4.ajaxloadwtlist.php
+
+js/
+====
+1.scriptcalf.js
+
+query
+=======
+
+1.CREATE TABLE IF NOT EXISTS `gd_calf_wt` (
+  `wt_id` int(11) NOT NULL AUTO_INCREMENT,
+  `calf_id` int(11) NOT NULL,
+  `dow` date NOT NULL,
+  `weight` int(11) NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY (`wt_id`)
+);
+
+2.ALTER TABLE `gd_constants` ADD  `feeding_days` DOUBLE NOT NULL AFTER  `tentative_days`
+
+
+============================================================================
+
+
+Hi Vipin,
+
+1. Farm Statistics
+
+Total Animal, Adult (nos) , Calf (nos ), Milking Cows (nos), Non-Milking Cows (nos),
+Pregnant confirs cows (nos), yet to confirm (nos), Non productive cows (nos),
+AI continuous and no response cows (nos)
+
+2. Milk yield report ################## DONE ###############
+
+Highest milk yielding  cow number with milk in LTRs ( date range )
+Lowest milk yielding cow number with milk yielding.
+
+3. Non productive cows list
+
+Milk yielding < 5 ltr and not pregnant cows  
+
+4. Feeding calf list  ################## DONE ###############
+
+
+5. Calf Details   ################## DONE ###############
+Add new born weight, then add weight after one month.
+Weight analyze each month.
+weight chart will give later.
+
+6. Milk Production page    ################## DONE ###############
+On load : auto focus on "Cow No" field.
+
+production adding by a day
+change morning, evening to two text box of AM, PM
